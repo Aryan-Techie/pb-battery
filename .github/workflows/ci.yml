@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      # A throwaway key, made for this run only. An APK from here does not install over a release.
+      PB_BATTERY_KEYS: ${{ github.workspace }}/../pb-battery-ci-key
+    steps:
+      - uses: actions/checkout@v4
+      - name: Use the preinstalled JDK 17
+        run: |
+          echo "JAVA_HOME=$JAVA_HOME_17_X64" >> "$GITHUB_ENV"
+          echo "$JAVA_HOME_17_X64/bin" >> "$GITHUB_PATH"
+      - name: Unit tests
+        run: ./build.sh test
+      - name: Build
+        run: ./build.sh build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pb-battery-ci-build
+          path: build/pb-battery.apk
+          if-no-files-found: error
