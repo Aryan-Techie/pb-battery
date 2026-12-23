@@ -16,7 +16,7 @@ jobs:
       # A throwaway key, made for this run only. An APK from here does not install over a release.
       PB_BATTERY_KEYS: ${{ github.workspace }}/../pb-battery-ci-key
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Use the preinstalled JDK 17
         run: |
           echo "JAVA_HOME=$JAVA_HOME_17_X64" >> "$GITHUB_ENV"
@@ -29,7 +29,7 @@ jobs:
         run: ./build.sh test
       - name: Build
         run: ./build.sh build
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: pb-battery-ci-build
           path: build/pb-battery.apk
