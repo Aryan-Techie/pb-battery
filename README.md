@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/media/hero.png" alt="A phone lying on its side shows a clock. A popup says: Phone battery 20%, connect the charger." width="100%">
+  <img src="docs/media/hero.webp" alt="A phone on a desk stand shows a clock. A popup says: Phone battery 80%, disconnect the charger." width="100%">
 </p>
 
 # PB Battery
@@ -105,6 +105,8 @@ the phone. On your computer, delete `~/.config/pb-battery` if you do not want to
 ## More
 
 [Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Android versions and choices](docs/android.md)
+
+The first picture is a photo of a real phone. The desk was tidied up with an image generator, and the app's own popup was put on the screen.
 
 PB Battery is an independent project. It is not affiliated with PhoneBox or Google. Android is a trademark of
 Google LLC.
