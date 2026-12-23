@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app" translatable="false">PB Battery</string>
+
+    <!-- Popups -->
+    <string name="battery_at">Phone battery %1$d%%</string>
+    <string name="connect">Connect the charger</string>
+    <string name="disconnect">Disconnect the charger</string>
+    <string name="charging">Phone is charging</string>
+    <string name="stopped">Phone stopped charging</string>
+    <string name="next_reminder">%1$d%% · reminder at %2$d%%</string>
+    <string name="tap_to_close">Tap to close</string>
+    <string name="tap_to_close_demo">Demo · Tap to close</string>
+
+    <!-- Popup details -->
+    <string name="charger">Charger</string>
+    <string name="connected">Connected</string>
+    <string name="not_connected">Not connected</string>
+    <string name="charging_speed">Charging speed</string>
+    <string name="drain">Battery drain</string>
+    <string name="per_hour">%1$d%% per hour</string>
+    <string name="milliamps">%1$d mA</string>
+    <string name="both">%1$s · %2$s</string>
+    <string name="full_in">Full in</string>
+    <string name="empty_in">Empty in</string>
+    <string name="about_minutes">about %1$d min</string>
+    <string name="about_hours">about %1$d h %2$d min</string>
+    <string name="temperature">Temperature</string>
+    <string name="celsius">%1$d°C</string>
+    <string name="voltage">Voltage</string>
+    <string name="volts">%1$.2f V</string>
+    <string name="health">Health</string>
+    <string name="health_good">Good</string>
+    <string name="health_hot">Too hot</string>
+    <string name="health_cold">Too cold</string>
+    <string name="health_dead">Worn out</string>
+    <string name="health_voltage">Voltage too high</string>
+    <string name="health_unknown">Unknown</string>
+
+    <!-- Notifications -->
+    <string name="channel_status">Battery status</string>
+    <string name="channel_status_about">The quiet entry Android requires while the app is listening.</string>
+    <string name="channel_reminders">Reminders</string>
+    <string name="channel_reminders_about">Used when a popup cannot be seen: no permission, screen off or phone locked.</string>
+    <string name="status_charging">%1$d%% · charging</string>
+    <string name="status_level">%1$d%%</string>
+    <string name="status_connect">%1$d%% · connect the charger</string>
+    <string name="status_disconnect">%1$d%% · disconnect the charger</string>
+    <string name="status_waiting">Watching the battery</string>
+    <string name="blocked">Reminders stopped</string>
+    <string name="blocked_about">Android did not let the app start again. Tap to turn reminders back on.</string>
+
+    <!-- Settings screen -->
+    <string name="percent">%1$d%%</string>
+    <string name="now_charging">Charging · reminder at %1$d%%</string>
+    <string name="now_draining">On battery · reminder at %1$d%%</string>
+    <string name="now_off">Reminders are off</string>
+    <string name="now_hidden">Nothing can be shown yet. Allow popups or notifications.</string>
+    <string name="reminders">Reminders</string>
+    <string name="connect_at">Connect at</string>
+    <string name="disconnect_at">Disconnect at</string>
+    <string name="lower">%1$s: lower</string>
+    <string name="raise">%1$s: higher</string>
+    <string name="show_demo">Show demo</string>
+    <string name="demo_needs_popups">Allow “Popups” first</string>
+    <string name="permissions">Permissions</string>
+    <string name="popups">Popups</string>
+    <string name="popups_about">Display the reminder over other apps</string>
+    <string name="notifications">Notifications</string>
+    <string name="notifications_about">For when a popup cannot be seen</string>
+    <string name="background">Battery optimisation</string>
+    <string name="background_about">Turn it off so Android does not stop the app</string>
+    <string name="allow">Allow</string>
+    <string name="allowed">Allowed</string>
+    <string name="turn_off">Turn off</string>
+    <string name="is_off">Off</string>
+    <string name="version">Version %1$s · no network access</string>
+</resources>
