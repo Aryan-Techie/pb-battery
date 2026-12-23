@@ -59,8 +59,12 @@ final class Reading {
     private String[] timeLeft(Context c, Pace pace) {
         int m = pace.minutesLeft(level, on, SystemClock.elapsedRealtime());
         if (m <= 0) return null;
-        return new String[]{c.getString(on ? R.string.full_in : R.string.empty_in),
-                m < 60 ? c.getString(R.string.about_minutes, m) : c.getString(R.string.about_hours, m / 60, m % 60)};
+        return new String[]{c.getString(on ? R.string.full_in : R.string.empty_in), duration(c, m)};
+    }
+
+    static String duration(Context c, int minutes) {
+        return minutes < 60 ? c.getString(R.string.about_minutes, minutes)
+                : c.getString(R.string.about_hours, minutes / 60, minutes % 60);
     }
 
     private int healthText() {

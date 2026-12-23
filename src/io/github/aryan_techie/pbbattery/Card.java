@@ -141,6 +141,8 @@ final class Card {
                 PixelFormat.TRANSLUCENT);
         place.gravity = Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL;
         place.y = home();
+        if (Build.VERSION.SDK_INT >= 28)                // stay in the middle when the camera hole is at one side
+            place.layoutInDisplayCutoutMode = WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_SHORT_EDGES;
         place.setTitle("PB Battery popup");
         try {
             windows.addView(root, place);
