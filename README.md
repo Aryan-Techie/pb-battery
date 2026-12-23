@@ -34,8 +34,8 @@ Both limits move in steps of 5: 5 to 50% for connecting, 55 to 100% for disconne
 
 ## Install
 
-There is no ready-made download yet, so you build it. That takes a few seconds and needs a JDK (17 or
-newer), the Android SDK with `platforms;android-36` and build tools, and `zip`.
+There is no ready-made download yet, so you build it. That takes a few seconds and needs a JDK (tested with
+17), the Android SDK with `platforms;android-36` and build tools, and `zip`.
 
 ```sh
 git clone https://github.com/Aryan-Techie/pb-battery.git

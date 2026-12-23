@@ -13,7 +13,7 @@ adb logcat -d -s PBBattery
 
 ## Working on the code
 
-You need a JDK (17 or newer), the Android SDK with `platforms;android-36` and any recent build tools,
+You need a JDK (tested with 17), the Android SDK with `platforms;android-36` and any recent build tools,
 and `zip`. There is no Gradle and nothing to download.
 
 ```sh
